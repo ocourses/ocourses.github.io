@@ -37,5 +37,5 @@ Certains cours ont aussi un site interactif.
 | [latex-template](https://github.com/ocots/latex-template) | Gabarit LaTeX : polycopiés, transparents, TD, examens |
 | [ocourses/conventions](https://github.com/ocourses/conventions) | Conventions de rédaction des cours |
 | [ocots-lint](https://github.com/ocourses/lint) | Vérification des sources LaTeX selon les conventions |
-| [ocots-site](https://github.com/ocourses/ocots-site) | Socle commun des sites de cours interactifs |
+| [site-kit](https://github.com/ocourses/site-kit) | Socle commun des sites de cours interactifs |
 | [agents](https://github.com/ocourses/agents) | Workflows GitHub Actions réutilisables avec agents IA |
