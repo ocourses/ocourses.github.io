@@ -37,5 +37,5 @@ Some courses also have an interactive website.
 | [latex-template](https://github.com/ocots/latex-template) | LaTeX template for lecture notes, slides, exercise sheets and exams |
 | [ocourses/conventions](https://github.com/ocourses/conventions) | Writing conventions for course documents |
 | [ocots-lint](https://github.com/ocourses/lint) | Checks of the LaTeX sources against the conventions |
-| [ocots-site](https://github.com/ocourses/ocots-site) | Common base of the interactive course websites |
+| [site-kit](https://github.com/ocourses/site-kit) | Common base of the interactive course websites |
 | [agents](https://github.com/ocourses/agents) | Reusable GitHub Actions workflows with AI agents |
